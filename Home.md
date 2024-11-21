@@ -31,3 +31,8 @@ Basic usage of the OctoberPeaks client (updated for `OctoberPeaks-1.0-pre4` but 
 * right-click on a block to use the selected item on it, where applicable (bucket on water, full bucket on air, fertilizer on crops, etc)
 * numbers `1` through `9` to select hotbar slot
   * when in inventory screen, click on an inventory item to select it in that hotbar slot
+
+
+## Server Commands
+
+Note that both the server and the stand-alone client running in single-player mode both listen to the [common server commands](https://github.com/jmdisher/OctoberProject/wiki/Server-Commands) in the console where they were launched.

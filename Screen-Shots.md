@@ -1,4 +1,4 @@
-Some basic screen shots of the running game (from the [v1.0-pre4 release](https://github.com/jmdisher/OctoberPeaks/releases/tag/v1.0-pre4)).
+Some basic screen shots of the running game (from the [v1.1 release](https://github.com/jmdisher/OctoberPeaks/releases/tag/v1.1)).
 
 ![Crafting stations](img/stations.jpeg)
 Crafting stations next to a mine entrance.

@@ -10,15 +10,17 @@ This will be based on OctoberProject 1.5.  Key changes:
 * client-side preferences
 * interactive interface for world and multi-player selection (not just command-line)
 * allow for other client-side view volumes above 3x3x3
+* sky light multiplier should consider more than just 1 block, making the appearance softer
 
 
 ### OctoberPeaks 1.2
 
+Release:  https://github.com/jmdisher/OctoberPeaks/releases/tag/v1.2
+
 This will be based on OctoberProject 1.4.  Key changes:
 
-* sky light multiplier should consider more than just 1 block, making the appearance softer
 * lava should damage entities and destroy items
-* world-gen changes:  basic caves, grass, clay
+* world-gen changes:  basic caves, grass
 * fire (should damage entities, destroy items, and spread)
 * connected "multi-block" items such as double-doors
 * fix liquid rendering at cuboid boundaries

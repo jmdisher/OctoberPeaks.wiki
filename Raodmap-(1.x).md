@@ -3,6 +3,14 @@ After the main work under the [OctoberProject roadmap](https://github.com/jmdish
 The 1.x OctoberPeaks releases exist as a way to de-scope [OctoberPeaks 2.0](https://github.com/jmdisher/OctoberPeaks/wiki/Roadmap-(2.0)).  This means that this roadmap will be updated as plans are made to peal away requirements for 2.0.
 
 
+### OctoberPeaks 1.4
+
+This will be based on OctoberProject 1.6.  Key changes:
+
+* sky light multiplier should consider more than just 1 block, making the appearance softer
+* additional logic block types and more fleshed out logic mechanics
+
+
 ### OctoberPeaks 1.3
 
 This will be based on OctoberProject 1.5.  Key changes:
@@ -10,7 +18,7 @@ This will be based on OctoberProject 1.5.  Key changes:
 * client-side preferences
 * interactive interface for world and multi-player selection (not just command-line)
 * allow for other client-side view volumes above 3x3x3
-* sky light multiplier should consider more than just 1 block, making the appearance softer
+* improvements to client-side lighting performance
 
 
 ### OctoberPeaks 1.2

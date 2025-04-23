@@ -9,9 +9,12 @@ This will be based on OctoberProject 1.6.  Key changes:
 
 * sky light multiplier should consider more than just 1 block, making the appearance softer
 * additional logic block types and more fleshed out logic mechanics
+* improve client-side management interfaces
 
 
 ### OctoberPeaks 1.3
+
+Release:  https://github.com/jmdisher/OctoberPeaks/releases/tag/v1.3
 
 This will be based on OctoberProject 1.5.  Key changes:
 

@@ -8,8 +8,10 @@ The 1.x OctoberPeaks releases exist as a way to de-scope [OctoberPeaks 2.0](http
 This will be based on OctoberProject 1.6.  Key changes:
 
 * sky light multiplier should consider more than just 1 block, making the appearance softer
-* additional logic block types and more fleshed out logic mechanics
-* improve client-side management interfaces
+* additional logic block types and more fleshed out logic mechanics (likely a diode, transistor, and some kind of "inventory sensor" - probably hopper control, too)
+* improve client-side management interfaces (delete worlds/servers, better feedback on UI meaning)
+* introduce a hoe and require plants to be on tilled ground (potentially creating more interesting hydration and fertilization mechanics).  The only reason this wasn't part of the original game is because it didn't fit into OctoberPlains' UI.
+* improve entity movement so things like falling don't feel so glitchy while also adding running/sneaking modes
 
 
 ### OctoberPeaks 1.3

@@ -2,6 +2,18 @@ After the main work under the [OctoberProject roadmap](https://github.com/jmdish
 
 The 1.x OctoberPeaks releases exist as a way to de-scope [OctoberPeaks 2.0](https://github.com/jmdisher/OctoberPeaks/wiki/Roadmap-(2.0)).  This means that this roadmap will be updated as plans are made to peal away requirements for 2.0.
 
+It is possible that 2.0 is never required and just kept as a "version infinity" to contain all the future ideas which are not yet planned, only to work their way into later 1.x releases.  The relevance of 2.0 is that it would be a point where compatibility with all the 1.x data could be scrapped to create a clean break.
+
+
+### OctoberPeaks 1.5
+
+This will be based on OctoberProject 1.7.  Key changes:
+
+* complete re-write of entity movement into a more complete physics simulation
+  * generalize collision with other entities and the environment
+  * details of what the mutations for this will entail are still being determined
+  * client-side movement with server-side validation
+
 
 ### OctoberPeaks 1.4
 
@@ -12,6 +24,7 @@ This will be based on OctoberProject 1.6.  Key changes:
 * improve client-side management interfaces (delete worlds/servers, better feedback on UI meaning)
 * introduce a hoe and require plants to be on tilled ground (potentially creating more interesting hydration and fertilization mechanics).  The only reason this wasn't part of the original game is because it didn't fit into OctoberPlains' UI.
 * improve entity movement so things like falling don't feel so glitchy while also adding running/sneaking modes
+  * change from shared client-server movement responsibility to client-owned, server-validated
 
 
 ### OctoberPeaks 1.3

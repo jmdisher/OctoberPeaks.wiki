@@ -17,6 +17,8 @@ This will be based on OctoberProject 1.7.  Key changes:
 
 ### OctoberPeaks 1.4
 
+Release:  https://github.com/jmdisher/OctoberPeaks/releases/tag/v1.4
+
 This will be based on OctoberProject 1.6.  Key changes:
 
 * sky light multiplier should consider more than just 1 block, making the appearance softer

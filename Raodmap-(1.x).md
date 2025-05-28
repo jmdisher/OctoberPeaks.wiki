@@ -5,7 +5,25 @@ The 1.x OctoberPeaks releases exist as a way to de-scope [OctoberPeaks 2.0](http
 It is possible that 2.0 is never required and just kept as a "version infinity" to contain all the future ideas which are not yet planned, only to work their way into later 1.x releases.  The relevance of 2.0 is that it would be a point where compatibility with all the 1.x data could be scrapped to create a clean break.
 
 
-### OctoberPeaks 1.5
+### OctoberPeaks 1.7 - "The Entity Update"
+
+This will be based on OctoberProject 1.9.  Key changes:
+
+* items on the ground will now be entities, impacting by physics and able to despawn if loaded for too long
+* bow+arrow
+* additional mobs (both hostile and passive)
+
+
+### OctoberPeaks 1.6 - "The Exploration Update"
+
+This will be based on OctoberProject 1.8.  Key changes:
+
+* more locations of interest within world gen (both on the surface and under ground)
+* ladders
+* more ores and tech tree
+
+
+### OctoberPeaks 1.5 - "The Movement Update"
 
 This will be based on OctoberProject 1.7.  Key changes:
 
@@ -13,6 +31,7 @@ This will be based on OctoberProject 1.7.  Key changes:
   * generalize collision with other entities and the environment
   * details of what the mutations for this will entail are still being determined
   * client-side movement with server-side validation
+  * add crouching and running
 
 
 ### OctoberPeaks 1.4

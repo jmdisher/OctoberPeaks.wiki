@@ -12,6 +12,7 @@ This will be based on OctoberProject 1.9.  Key changes:
 * items on the ground will now be entities, impacting by physics and able to despawn if loaded for too long
 * bow+arrow
 * additional mobs (both hostile and passive)
+* generalize collision with other entities and the environment
 
 
 ### OctoberPeaks 1.6 - "The Exploration Update"
@@ -25,10 +26,12 @@ This will be based on OctoberProject 1.8.  Key changes:
 
 ### OctoberPeaks 1.5 - "The Movement Update"
 
+Release:  https://github.com/jmdisher/OctoberPeaks/releases/tag/v1.5
+
 This will be based on OctoberProject 1.7.  Key changes:
 
 * complete re-write of entity movement into a more complete physics simulation
-  * generalize collision with other entities and the environment
+  * ~~generalize collision with other entities and the environment (DEFER to 1.7)~~
   * details of what the mutations for this will entail are still being determined
   * client-side movement with server-side validation
   * add crouching and running

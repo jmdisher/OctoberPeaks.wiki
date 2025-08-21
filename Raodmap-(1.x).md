@@ -5,6 +5,17 @@ The 1.x OctoberPeaks releases exist as a way to de-scope [OctoberPeaks 2.0](http
 It is possible that 2.0 is never required and just kept as a "version infinity" to contain all the future ideas which are not yet planned, only to work their way into later 1.x releases.  The relevance of 2.0 is that it would be a point where compatibility with all the 1.x data could be scrapped to create a clean break.
 
 
+### OctoberPeaks 1.8 - "The Formalization Update"
+
+This will be based on OctoberProject 1.10.  Key changes:
+
+* add enchantment mechanic
+* support creating custom portals
+* invert logic of block and entity mutations to use pluggable event handling helpers (configured by data file per block/entity)
+* increase viewable distance defaults and improve network IO scheduling to pack smaller cuboids
+* more flexible server configuration and less rigid internal server (single-player) configuration
+
+
 ### OctoberPeaks 1.7 - "The Entity Update"
 
 This will be based on OctoberProject 1.9.  Key changes:
@@ -21,6 +32,7 @@ This will be based on OctoberProject 1.8.  Key changes:
 
 * more locations of interest within world gen (both on the surface and under ground)
 * ladders
+* portals
 * more ores and tech tree
 
 

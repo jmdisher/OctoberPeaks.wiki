@@ -24,9 +24,14 @@ This will be based on OctoberProject 1.9.  Key changes:
 * bow+arrow
 * additional mobs (both hostile and passive)
 * generalize collision with other entities and the environment
+* taller player
+* improve handling of visible entity range
+* better handling of entities "stuck" in blocks
 
 
 ### OctoberPeaks 1.6 - "The Exploration Update"
+
+Release:  https://github.com/jmdisher/OctoberPeaks/releases/tag/v1.6
 
 This will be based on OctoberProject 1.8.  Key changes:
 

@@ -5,9 +5,32 @@ The 1.x OctoberPeaks releases exist as a way to de-scope [OctoberPeaks 2.0](http
 It is possible that 2.0 is never required and just kept as a "version infinity" to contain all the future ideas which are not yet planned, only to work their way into later 1.x releases.  The relevance of 2.0 is that it would be a point where compatibility with all the 1.x data could be scrapped to create a clean break.
 
 
-### OctoberPeaks 1.8 - "The Formalization Update"
+### OctoberPeaks 1.11 - "The Optimization Update"
 
-This will be based on OctoberProject 1.10.  Key changes:
+This will be based on OctoberProject 1.13.  Key changes:
+
+* performance enhancements for client-side rendering in terms of updates to entities and state changes
+* test dynamic cuboid combination to avoid so many per-frame render calls
+* formalized whole-system benchmarks to stress multi-player network, creature entities, or passive entity saturation
+* create "spawn cuboid(s)" as always loaded to improve initial connection performance and behaviour
+* improve scalability of server-side network scheduling (scale-out per-client overhead)
+* re-write SpeculativeProjection to more cleanly provide client-side updates, eliminate old considerations, and improve client-side projection
+* avoid redundant server-side write-back
+
+
+### OctoberPeaks 1.10 - "The Animation Update"
+
+This will be based on OctoberProject 1.12.  Key changes:
+
+* add more internal event hooks
+* add sounds for event hooks
+* animate moving entities more fluidly
+* create animation frames for entities in the world
+
+
+### OctoberPeaks 1.9 - "The Formalization Update"
+
+This will be based on OctoberProject 1.11.  Key changes:
 
 * add enchantment mechanic
 * support creating custom portals
@@ -16,17 +39,29 @@ This will be based on OctoberProject 1.10.  Key changes:
 * more flexible server configuration and less rigid internal server (single-player) configuration
 
 
+### OctoberPeaks 1.8 - "The Entity Expansion Update"
+
+Note that this was split from 1.7 in order to test those changes earlier.
+
+This will be based on OctoberProject 1.10.  Key changes:
+
+* bow+arrow
+* additional mobs (both hostile and passive)
+* generalize collision with other entities and the environment and allow things like water to "push" entities
+* falling block entities (sand)
+* knockback in attacks
+* basic explosion support
+
+
 ### OctoberPeaks 1.7 - "The Entity Update"
 
 This will be based on OctoberProject 1.9.  Key changes:
 
-* items on the ground will now be entities, impacting by physics and able to despawn if loaded for too long
-* bow+arrow
-* additional mobs (both hostile and passive)
-* generalize collision with other entities and the environment
+* items on the ground will now be entities, impacted by physics and able to despawn if loaded for too long
 * taller player
 * improve handling of visible entity range
 * better handling of entities "stuck" in blocks
+* movement simplification to remove those "stutter" cases
 
 
 ### OctoberPeaks 1.6 - "The Exploration Update"

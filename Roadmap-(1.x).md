@@ -55,6 +55,8 @@ This will be based on OctoberProject 1.10.  Key changes:
 
 ### OctoberPeaks 1.7 - "The Entity Update"
 
+Release:  https://github.com/jmdisher/OctoberPeaks/releases/tag/v1.7
+
 This will be based on OctoberProject 1.9.  Key changes:
 
 * items on the ground will now be entities, impacted by physics and able to despawn if loaded for too long

@@ -41,6 +41,8 @@ This will be based on OctoberProject 1.11.  Key changes:
 
 ### OctoberPeaks 1.8 - "The Entity Expansion Update"
 
+Release:  https://github.com/jmdisher/OctoberPeaks/releases/tag/v1.8
+
 Note that this was split from 1.7 in order to test those changes earlier.
 
 This will be based on OctoberProject 1.10.  Key changes:
@@ -50,7 +52,6 @@ This will be based on OctoberProject 1.10.  Key changes:
 * generalize collision with other entities and the environment and allow things like water to "push" entities
 * falling block entities (sand)
 * knockback in attacks
-* basic explosion support
 
 
 ### OctoberPeaks 1.7 - "The Entity Update"

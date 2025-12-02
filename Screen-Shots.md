@@ -1,14 +1,20 @@
-Some basic screen shots of the running game (from the [v1.1 release](https://github.com/jmdisher/OctoberPeaks/releases/tag/v1.1)).
+Some basic screen shots of the running game (from the [v1.8 release](https://github.com/jmdisher/OctoberPeaks/releases/tag/v1.8)).
 
-![Crafting stations](img/stations.jpeg)
-Crafting stations next to a mine entrance.
+![General world-gen showing a hill in the distance](img/hill.jpeg)
+General world-gen showing a hill in the distance.
 
-![Plants and trees](img/plants.jpeg)
-Trees with some crops in the background.
+![A cow on the slope with a pond in the valley](img/cow_and_pong.jpeg)
+A cow on the slope with a pond in the valley.
 
-![Water](img/water.jpeg)
-A body of water with a single water source shown on the shore in the foreground.
+![A cave near the surface](img/cave.jpeg)
+A cave near the surface.
 
-![Crafting in a station](img/crafting.jpeg)
-Using a quern to manually craft some flour from wheat.
+![Common interactive stations](img/stations.jpeg)
+Common interactive stations:  Crafting table, furnance, chest, quern, with a bed in the foreground.
+
+![Common surface ores](img/ores.jpeg)
+Common surface ores:  Copper and coal.
+
+![A building interior](img/interior.jpeg)
+The interior of a basic building, lit by a torch.
 

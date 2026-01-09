@@ -5,9 +5,18 @@ The 1.x OctoberPeaks releases exist as a way to de-scope [OctoberPeaks 2.0](http
 It is possible that 2.0 is never required and just kept as a "version infinity" to contain all the future ideas which are not yet planned, only to work their way into later 1.x releases.  The relevance of 2.0 is that it would be a point where compatibility with all the 1.x data could be scrapped to create a clean break.
 
 
-### OctoberPeaks 1.11 - "The Optimization Update"
+### OctoberPeaks 1.12 - "The Motion Update"
 
 This will be based on OctoberProject 1.13.  Key changes:
+
+* introduce blocks which can push/pull blocks in the world (up to some limit)
+* create sub-block collision
+* introduce sub-blocks such as stairs, slabs, and proper doors
+
+
+### OctoberPeaks 1.11 - "The Optimization Update"
+
+This will be based on OctoberProject 1.12.  Key changes:
 
 * performance enhancements for client-side rendering in terms of updates to entities and state changes
 * test dynamic cuboid combination to avoid so many per-frame render calls
@@ -20,15 +29,16 @@ This will be based on OctoberProject 1.13.  Key changes:
 
 ### OctoberPeaks 1.10 - "The Animation Update"
 
-This will be based on OctoberProject 1.12.  Key changes:
+This will be based on OctoberProject 1.11.  Key changes:
 
-* add more internal event hooks
 * add sounds for event hooks
 * animate moving entities more fluidly
 * create animation frames for entities in the world
 
 
 ### OctoberPeaks 1.9 - "The Formalization Update"
+
+Release:  https://github.com/jmdisher/OctoberPeaks/releases/tag/v1.9
 
 This will be based on OctoberProject 1.11.  Key changes:
 

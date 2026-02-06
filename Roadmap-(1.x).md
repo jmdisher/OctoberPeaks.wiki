@@ -12,6 +12,7 @@ This will be based on OctoberProject 1.13.  Key changes:
 * introduce blocks which can push/pull blocks in the world (up to some limit)
 * create sub-block collision
 * introduce sub-blocks such as stairs, slabs, and proper doors
+* add creative flight
 
 
 ### OctoberPeaks 1.11 - "The Optimization Update"
@@ -21,13 +22,16 @@ This will be based on OctoberProject 1.12.  Key changes:
 * performance enhancements for client-side rendering in terms of updates to entities and state changes
 * test dynamic cuboid combination to avoid so many per-frame render calls
 * formalized whole-system benchmarks to stress multi-player network, creature entities, or passive entity saturation
-* create "spawn cuboid(s)" as always loaded to improve initial connection performance and behaviour
 * improve scalability of server-side network scheduling (scale-out per-client overhead)
+* verify that dynamic network fall-back works (dropping cuboids from client when the network can't keep up)
 * re-write SpeculativeProjection to more cleanly provide client-side updates, eliminate old considerations, and improve client-side projection
 * avoid redundant server-side write-back
+* use more aggressive logical caching on server (unchanged data cached across ticks)
 
 
 ### OctoberPeaks 1.10 - "The Animation Update"
+
+Release:  https://github.com/jmdisher/OctoberPeaks/releases/tag/v1.10
 
 This will be based on OctoberProject 1.11.  Key changes:
 

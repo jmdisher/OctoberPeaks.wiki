@@ -5,6 +5,14 @@ The 1.x OctoberPeaks releases exist as a way to de-scope [OctoberPeaks 2.0](http
 It is possible that 2.0 is never required and just kept as a "version infinity" to contain all the future ideas which are not yet planned, only to work their way into later 1.x releases.  The relevance of 2.0 is that it would be a point where compatibility with all the 1.x data could be scrapped to create a clean break.
 
 
+### OctoberPeaks 1.13 - "The Productive Update"
+
+This will be based on OctoberProject 1.14.  Key changes:
+
+* complete change to the AI system, allowing creatures in the world to have concepts of high-level "goals" and "fears" driving their more immediate actions
+* create a creature analogous to a Minecraft villager, creating mechanics for trade and broader interaction with a living world
+
+
 ### OctoberPeaks 1.12 - "The Motion Update"
 
 This will be based on OctoberProject 1.13.  Key changes:
@@ -16,6 +24,8 @@ This will be based on OctoberProject 1.13.  Key changes:
 
 
 ### OctoberPeaks 1.11 - "The Optimization Update"
+
+Release:  https://github.com/jmdisher/OctoberPeaks/releases/tag/v1.11
 
 This will be based on OctoberProject 1.12.  Key changes:
 

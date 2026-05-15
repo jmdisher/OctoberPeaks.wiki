@@ -5,6 +5,24 @@ The 1.x OctoberPeaks releases exist as a way to de-scope [OctoberPeaks 2.0](http
 It is possible that 2.0 is never required and just kept as a "version infinity" to contain all the future ideas which are not yet planned, only to work their way into later 1.x releases.  The relevance of 2.0 is that it would be a point where compatibility with all the 1.x data could be scrapped to create a clean break.
 
 
+### OctoberPeaks 1.14 - "The Fleshed-Out Update"
+
+This will be based on OctoberProject 1.15.  Key changes (*subject to change*):
+
+* torches on walls
+* balance plant growth time
+* add plant hydration mechanic
+* make trees grow in stages
+* lava bucket as fuel
+* upside-down stairs
+* formalize stair/slab textures
+* add sounds:  broken tool, block mover activation
+* "drop as passive" should "throw as passive"
+* leather from animals
+* event on repair block (for particles)
+* improve client graphics performance
+
+
 ### OctoberPeaks 1.13 - "The Productive Update"
 
 This will be based on OctoberProject 1.14.  Key changes:
@@ -14,6 +32,8 @@ This will be based on OctoberProject 1.14.  Key changes:
 
 
 ### OctoberPeaks 1.12 - "The Motion Update"
+
+Release:  https://github.com/jmdisher/OctoberPeaks/releases/tag/v1.12
 
 This will be based on OctoberProject 1.13.  Key changes:
 

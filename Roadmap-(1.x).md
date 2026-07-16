@@ -25,6 +25,8 @@ This will be based on OctoberProject 1.15.  Key changes (*subject to change*):
 
 ### OctoberPeaks 1.13 - "The Productive Update"
 
+Release:  https://github.com/jmdisher/OctoberPeaks/releases/tag/v1.13
+
 This will be based on OctoberProject 1.14.  Key changes:
 
 * complete change to the AI system, allowing creatures in the world to have concepts of high-level "goals" and "fears" driving their more immediate actions

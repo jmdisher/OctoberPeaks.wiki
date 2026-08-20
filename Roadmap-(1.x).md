@@ -21,6 +21,9 @@ This will be based on OctoberProject 1.15.  Key changes (*subject to change*):
 * leather from animals
 * event on repair block (for particles)
 * improve client graphics performance
+* implement server messaging support
+* add gravel and increase sand use in worldgen
+* create glass block and potentially some use of gravel
 
 
 ### OctoberPeaks 1.13 - "The Productive Update"

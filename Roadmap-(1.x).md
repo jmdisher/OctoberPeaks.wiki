@@ -5,25 +5,48 @@ The 1.x OctoberPeaks releases exist as a way to de-scope [OctoberPeaks 2.0](http
 It is possible that 2.0 is never required and just kept as a "version infinity" to contain all the future ideas which are not yet planned, only to work their way into later 1.x releases.  The relevance of 2.0 is that it would be a point where compatibility with all the 1.x data could be scrapped to create a clean break.
 
 
+### OctoberPeaks 1.15 - "The Flavour Update"
+
+This will be based on OctoberProject 1.16.  Key changes (*subject to change*):
+
+* balance plant growth time
+* add sounds:  block mover activation, sounds for breaking different block types
+* improve creature AI to properly navigate sub-blocks
+* add chickens for features
+* add a source of string (sheep or cotton, maybe something hostile like a spider)
+* bonus melee damage while falling
+* basic user auth system (just a server-assigned password with a basic salted exchange)
+* custom user skins:  with client-local and server-local storage
+* show item held in hand (both first-person and third-person)
+* show attack/action animation (both first-person and third-person)
+* eating and sleeping should take time and not be instant
+* add new world generation buildings with loot
+* continue greedy meshing experimentation (is this good enough at parallax?)
+* increase maximum view distance
+* reconsider more plant growth phases
+* increase water flow distance
+
+
 ### OctoberPeaks 1.14 - "The Fleshed-Out Update"
 
-This will be based on OctoberProject 1.15.  Key changes (*subject to change*):
+Release:  https://github.com/jmdisher/OctoberPeaks/releases/tag/v1.14
+
+This will be based on OctoberProject 1.15.  Key changes:
 
 * torches on walls
-* balance plant growth time
 * add plant hydration mechanic
 * make trees grow in stages
 * lava bucket as fuel
 * upside-down stairs
 * formalize stair/slab textures
-* add sounds:  broken tool, block mover activation
+* add sounds:  broken tool, finished enchantment
 * "drop as passive" should "throw as passive"
 * leather from animals
 * event on repair block (for particles)
 * improve client graphics performance
 * implement server messaging support
 * add gravel and increase sand use in worldgen
-* create glass block and potentially some use of gravel
+* create glass block
 
 
 ### OctoberPeaks 1.13 - "The Productive Update"

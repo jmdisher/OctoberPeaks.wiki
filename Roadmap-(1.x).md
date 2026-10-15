@@ -29,7 +29,7 @@ This will be based on OctoberProject 1.16.  Key changes (*subject to change*):
 
 ### OctoberPeaks 1.14 - "The Fleshed-Out Update"
 
-Release:  https://github.com/jmdisher/OctoberPeaks/releases/tag/v1.14
+Release:  https://github.com/jmdisher/OctoberPeaks/releases/tag/v1.14.1
 
 This will be based on OctoberProject 1.15.  Key changes:
 

@@ -9,22 +9,26 @@ It is possible that 2.0 is never required and just kept as a "version infinity" 
 
 This will be based on OctoberProject 1.16.  Key changes (*subject to change*):
 
-* balance plant growth time
-* add sounds:  block mover activation, sounds for breaking different block types
-* improve creature AI to properly navigate sub-blocks
-* add chickens for features
-* add a source of string (sheep or cotton, maybe something hostile like a spider)
+* add sounds:  block mover activation, attacks, sounds for breaking different block types (continuous sounds for feedback)
+* improve creature AI to properly navigate sub-blocks (including door usage for villagers)
+* add chickens for feathers
+* add a source of string (sheep, silkworms, or cotton, maybe something hostile like a spider)
 * bonus melee damage while falling
 * basic user auth system (just a server-assigned password with a basic salted exchange)
 * custom user skins:  with client-local and server-local storage
 * show item held in hand (both first-person and third-person)
 * show attack/action animation (both first-person and third-person)
-* eating and sleeping should take time and not be instant
-* add new world generation buildings with loot
+* eating and sleeping should take time and not be instant (sleeping will require player location handling)
+* add new world generation buildings with loot (should generalize this into a "loot table" concept)
 * continue greedy meshing experimentation (is this good enough at parallax?)
 * increase maximum view distance
-* reconsider more plant growth phases
+* reconsider more plant growth phases (and rebalance growth time)
 * increase water flow distance
+* rebalance world brightness (either find a new use for diffuse lighting or reduce base lighting)
+* replace villager house structures
+* add long grass in world generation
+* add ice blocks and a cold biome
+* should weather (rain/snow) be added?
 
 
 ### OctoberPeaks 1.14 - "The Fleshed-Out Update"

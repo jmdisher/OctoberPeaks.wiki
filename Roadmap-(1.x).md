@@ -4,6 +4,22 @@ The 1.x OctoberPeaks releases exist as a way to de-scope [OctoberPeaks 2.0](http
 
 It is possible that 2.0 is never required and just kept as a "version infinity" to contain all the future ideas which are not yet planned, only to work their way into later 1.x releases.  The relevance of 2.0 is that it would be a point where compatibility with all the 1.x data could be scrapped to create a clean break.
 
+### OctoberPeaks 1.16 - "The Weather Update"
+
+This will be based on OctoberProject 1.17.  Key changes (*subject to change*):
+
+* show item held in hand (both first-person and third-person)
+* show attack/action animation (both first-person and third-person)
+* eating and sleeping should take time and not be instant (sleeping will require player location handling)
+* add new world generation buildings with loot (should generalize this into a "loot table" concept)
+* continue greedy meshing experimentation (is this good enough at parallax?)
+* increase maximum view distance
+* replace villager house structures
+* add long grass in world generation
+* add ice blocks and a cold biome
+* add rain and snow (rain waters tilled soil and snow accumulates)
+* add an enchantment along the lines of "silk touch" to pick up ice/glass/leaves
+
 
 ### OctoberPeaks 1.15 - "The Flavour Update"
 
@@ -11,24 +27,14 @@ This will be based on OctoberProject 1.16.  Key changes (*subject to change*):
 
 * add sounds:  block mover activation, attacks, sounds for breaking different block types (continuous sounds for feedback)
 * improve creature AI to properly navigate sub-blocks (including door usage for villagers)
-* add chickens for feathers
-* add a source of string (sheep, silkworms, or cotton, maybe something hostile like a spider)
+* add chickens for feathers (falls slowly)
+* add spiders for string (can crawl up walls and on ceiling)
 * bonus melee damage while falling
 * basic user auth system (just a server-assigned password with a basic salted exchange)
 * custom user skins:  with client-local and server-local storage
-* show item held in hand (both first-person and third-person)
-* show attack/action animation (both first-person and third-person)
-* eating and sleeping should take time and not be instant (sleeping will require player location handling)
-* add new world generation buildings with loot (should generalize this into a "loot table" concept)
-* continue greedy meshing experimentation (is this good enough at parallax?)
-* increase maximum view distance
 * reconsider more plant growth phases (and rebalance growth time)
 * increase water flow distance
 * rebalance world brightness (either find a new use for diffuse lighting or reduce base lighting)
-* replace villager house structures
-* add long grass in world generation
-* add ice blocks and a cold biome
-* should weather (rain/snow) be added?
 
 
 ### OctoberPeaks 1.14 - "The Fleshed-Out Update"
